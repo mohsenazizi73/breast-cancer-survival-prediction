@@ -1,0 +1,118 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 # Breast Cancer Survival Prediction (Netherlands)\
+\
+This repository contains an applied machine learning notebook that predicts **breast cancer survival outcomes**\
+using a real-world clinical dataset from the **Netherlands Cancer Registry (NCR)**.\
+\
+The notebook follows an end-to-end workflow: exploratory analysis, preprocessing, feature encoding,\
+class imbalance handling, model training, and evaluation across multiple classification algorithms.\
+\
+---\
+\
+## Project Goal\
+\
+Estimate **survival vs. mortality** using a globally accepted clinical benchmark:\
+\
+- Patients with **survival duration < 5 years** after diagnosis are labeled **Deceased (1)**\
+- Otherwise labeled **Surviving (0)**\
+\
+> Important: The original survival duration feature is removed from model inputs to prevent **data leakage**.\
+\
+---\
+\
+## Dataset\
+\
+- Source: Netherlands Cancer Registry (NCR)\
+- Domain: Healthcare / Oncology\
+- Size: ~60,000 patient records\
+- Features: Diagnostic variables + treatment variables\
+- Target: 5-year survival outcome (binary classification)\
+\
+---\
+\
+## Data Availability\
+\
+The dataset used in this project originates from the Netherlands Cancer Registry (NCR).\
+Due to licensing and redistribution restrictions, the raw data is not included\
+in this repository.\
+\
+Researchers interested in the data should request access directly from the\
+Netherlands Cancer Registry under the applicable terms and conditions.\
+\
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+\cf0 ---\
+\
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+\cf0 ## Models Evaluated\
+\
+- Logistic Regression\
+- K-Nearest Neighbors (KNN)\
+- Linear SVM\
+- Decision Tree\
+- Random Forest\
+- XGBoost (optional)\
+- Neural Networks:\
+  - scikit-learn MLP\
+  - TensorFlow (optional)\
+\
+---\
+\
+## Evaluation\
+\
+Models are compared using:\
+- **Overall accuracy**\
+- **Confusion matrices** (Train / Test / Validation)\
+- **Class-level error patterns** (FP/FN behavior)\
+- **Inference runtime** on the test set (practical efficiency)\
+\
+---\
+\
+## Key Findings (Summary)\
+\
+- **Highest accuracy**: XGBoost, Decision Tree, and Random Forest (very close results)\
+- **Best accuracy\'96efficiency trade-off**: Logistic Regression (fast inference + strong accuracy + interpretability)\
+- Treatment-related variables noticeably improve predictive performance.\
+- Year of diagnosis acts as a proxy feature for improvements in screening and treatment over time.\
+\
+---\
+\
+## How to Run Locally\
+\
+### 1) Create and activate a virtual environment\
+```bash\
+python -m venv .venv\
+source .venv/bin/activate   # macOS/Linux\
+# .venv\\Scripts\\activate    # Windows \
+\
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+\cf0 --- \
+\
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+\cf0 ## Ethics and Intended Use\
+\
+This analysis is intended solely for educational and research purposes.\
+The machine learning models presented here are not diagnostic tools and\
+must not be used for definitive clinical decision-making.\
+\
+All predictions should be interpreted in collaboration with qualified\
+healthcare professionals and within proper clinical context. \
+\
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+\cf0 --- \
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+\cf0 \
+## License\
+\
+This project is licensed under the Creative Commons Attribution\'96NonCommercial 4.0\
+International License (CC BY-NC 4.0).\
+\
+Educational and research use only.\
+\
+\
+}
